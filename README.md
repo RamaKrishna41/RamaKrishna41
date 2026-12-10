@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="./assets/github-banner.png"
+       alt="Rama Krishna Gonuguntla - Cloud and DevOps Engineer"
+       width="100%" />
+</p>
+
 # ☁️ Rama Krishna Gonuguntla
 
 ### Cloud & DevOps Engineer | Kubernetes | Docker | GitOps | Cloud Automation
@@ -134,7 +140,7 @@ I'm interested in building practical projects around:
 </p>
 
 ---
-
+<!--
 <p align="center">
   <b>☁️ Think Cloud. Automate Everything. Deploy Anywhere.</b>
 </p>
@@ -142,3 +148,4 @@ I'm interested in building practical projects around:
 <p align="center">
   <i>Building the future, one deployment at a time.</i>
 </p>
+-->
