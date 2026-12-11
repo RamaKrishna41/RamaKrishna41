@@ -9,14 +9,14 @@
 ### Cloud & DevOps Engineer | Kubernetes | Docker | GitOps | Cloud Automation
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Multi--Cloud-Cloud%20Native-blue?style=for-the-badge&logo=icloud" />
+  <img src="https://img.shields.io/badge/Cloud-Cloud%20Native-blue?style=for-the-badge&logo=icloud" />
   <img src="https://img.shields.io/badge/DevOps-Automation-orange?style=for-the-badge&logo=githubactions" />
   <img src="https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
 </p>
 
 Welcome to my GitHub profile! 🚀
 
-I'm passionate about **Multi-Cloud Computing, DevOps Engineering, Kubernetes, and Cloud-Native Technologies**.
+I'm passionate about **Cloud Computing, DevOps Engineering, Kubernetes, and Cloud-Native Technologies**.
 
 I enjoy exploring modern infrastructure, automating deployment workflows, and building scalable applications using containerization, orchestration, and GitOps practices.
 
@@ -26,7 +26,7 @@ My goal is to develop practical solutions that make infrastructure more reliable
 
 ## 🚀 Areas of Interest
 
-- ☁️ Multi-cloud architecture and cloud infrastructure.
+- ☁️ Cloud architecture and cloud infrastructure.
 - ☸️ Kubernetes orchestration and container management.
 - 🐳 Docker containerization and application deployment.
 - 🔄 GitOps and continuous delivery using ArgoCD.
@@ -37,7 +37,7 @@ My goal is to develop practical solutions that make infrastructure more reliable
 
 ---
 
-## ☁️ Multi-Cloud Ecosystem
+## ☁️ Cloud Ecosystem
 
 ### Cloud Platforms
 
@@ -77,17 +77,17 @@ My goal is to develop practical solutions that make infrastructure more reliable
 
 ## ⚙️ My DevOps Technology Focus
 
-| Category | Technologies |
-|---|---|
-| Cloud Computing | AWS, Azure, GCP |
-| Containerization | Docker |
-| Container Orchestration | Kubernetes |
-| Kubernetes Package Management | Helm |
-| GitOps & Continuous Delivery | ArgoCD |
-| Version Control | Git, GitHub |
-| Automation & Scripting | Python |
+| Category | Technologies         |
+|---|----------------------|
+| Cloud Computing | Azure, GCP, AWS      |
+| Containerization | Docker               |
+| Container Orchestration | Kubernetes           |
+| Kubernetes Package Management | Helm                 |
+| GitOps & Continuous Delivery | ArgoCD               |
+| Version Control | Git, GitHub          |
+| Automation & Scripting | Python               |
 | Application Development | React, Django, JavaScript |
-| Databases | SQL |
+| Databases | SQL                  |
 
 ---
 
@@ -95,7 +95,7 @@ My goal is to develop practical solutions that make infrastructure more reliable
 
 I'm interested in building practical projects around:
 
-- ☁️ **Multi-Cloud Infrastructure:** Deploying and managing cloud-native workloads across AWS, Azure, and GCP.
+- ☁️ **Cloud Infrastructure:** Deploying and managing cloud-native workloads across AWS, Azure, and GCP.
 - ☸️ **Kubernetes Deployment Platform:** Containerized applications deployed using Kubernetes and Helm.
 - 🔄 **GitOps Automation:** Managing Kubernetes deployments through ArgoCD.
 - 🐳 **Containerized Applications:** Building and deploying applications using Docker.
@@ -127,7 +127,7 @@ I'm interested in building practical projects around:
 - Building GitOps workflows using ArgoCD.
 - Automating Kubernetes deployments using Helm.
 - Developing reusable cloud-native deployment architectures.
-- Exploring multi-cloud infrastructure automation and best practices.
+- Exploring cloud infrastructure automation and best practices.
 
 ---
 
